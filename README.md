@@ -2,7 +2,7 @@
 
 Republic UI replaces the in-game interface of Workers & Resources: Soviet Republic with a Dear ImGui Direct3D 11 renderer. It runs as a TesmioLoader plugin on the 64-bit Steam build 1.2.0.9.
 
-[Русская версия](README.ru.md) · [Modding API](MODDING-API.md) · [GitHub](https://github.com/MangoTCF/republic-ui)
+[Русская версия](README.ru.md) · [Modding API](MODDING-API.md) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3851990205) · [GitHub](https://github.com/MangoTCF/republic-ui)
 
 ## What it replaces
 

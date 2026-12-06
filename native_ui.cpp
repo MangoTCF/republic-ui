@@ -70,7 +70,7 @@ KeyButton originalKeyDown, originalKeyPress;
 NamedButton originalNamedDown, originalNamedPress;
 ControlSetting originalControlSetting;
 ControlAxis originalControlAxis;
-bool enabled = true, wasF9Down = false, picking = false;
+bool enabled = true, wasToggleDown = false, picking = false;
 bool stockBuilding = false;
 bool cleanBuilding = false;
 const void* activeInspectorWindow = nullptr;
@@ -774,7 +774,7 @@ void preferences(Command* command = nullptr)
     changed |= live_ui::checkbox("Use stock paper texture", &prefs.paper);
     changed |= live_ui::checkbox("Show inspector diagnostics", &prefs.buildingDebug);
     if (changed) savePreferences();
-    if (command && ImGui::Button("Switch to stock HUD [F9]")) {
+    if (command && ImGui::Button("Switch to stock HUD [Ctrl+Shift+U]")) {
         command->leave = true;
         ImGui::CloseCurrentPopup();
     }
@@ -855,7 +855,7 @@ Command titleUi(void* game)
     if (ImGui::Button("Customize", {half, px(31)})) ImGui::OpenPopup("Customize");
     ImGui::SameLine();
     if (ImGui::Button("Quit game", {half, px(31)})) command.title = int(native::TitleAction::Quit);
-    if (ImGui::Button("Stock menu  [F9]", {-1, px(28)})) command.leave = true;
+    if (ImGui::Button("Stock menu  [Ctrl+Shift+U]", {-1, px(28)})) command.leave = true;
     preferences();
     ImGui::End();
     return command;
@@ -2836,7 +2836,7 @@ Command worldUi(void* game, const native::WorldInfo& info, const std::vector<Ins
 
 void handleToggle()
 {
-    if (!live_ui::takeToggle(VK_F9, wasF9Down)) return;
+    if (!live_ui::takeToggleChord('U', true, true, false, wasToggleDown)) return;
     enabled = picking || stockBuilding || stockScenarioObjectives || !enabled;
     live_ui::enableLoadingView(enabled);
     picking = false;

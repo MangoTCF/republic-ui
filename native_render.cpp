@@ -839,6 +839,18 @@ bool takeToggle(int virtualKey, bool& previous)
     return activated;
 }
 
+bool takeToggleChord(int virtualKey, bool ctrl, bool shift, bool alt, bool& previous)
+{
+    const bool keyDown = foreground() && (GetAsyncKeyState(virtualKey) & 0x8000) != 0;
+    const bool ctrlDown = (GetAsyncKeyState(VK_CONTROL) & 0x8000) != 0;
+    const bool shiftDown = (GetAsyncKeyState(VK_SHIFT) & 0x8000) != 0;
+    const bool altDown = (GetAsyncKeyState(VK_MENU) & 0x8000) != 0;
+    const bool down = keyDown && ctrlDown == ctrl && shiftDown == shift && altDown == alt;
+    const bool activated = down && !previous;
+    previous = down;
+    return activated;
+}
+
 void discardClick(const TsmHost* host)
 {
     const auto* engine = static_cast<const unsigned char*>(host->engineModule);

@@ -87,4 +87,4 @@ Call `ui->d3d11Device()` to get the live `ID3D11Device*` for creating textures.
 
 Both `republic_ui.dll` and Panel Foundry (`wrsr_gui.dll`) chain onto existing `ff 25` jumps at `0x3367f0`, so load order does not matter.
 
-Plugins can register with both Republic UI and Panel Foundry at startup. While Republic UI is active, `ui->isActive()` returns `1` so stock canvas overlays can skip drawing. If the player switches back to the stock interface with F9, Panel Foundry handles the frame.
+Plugins can register with both Republic UI and Panel Foundry at startup. While Republic UI is active, `ui->isActive()` returns `1` so stock canvas overlays can skip drawing. If the player switches back to the stock interface with Ctrl+Shift+U, Panel Foundry handles the frame.

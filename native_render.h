@@ -75,6 +75,7 @@ void itemTooltip(const char* format, ...) IM_FMTARGS(1);
 bool beginItemTooltip(ImGuiHoveredFlags flags = ImGuiHoveredFlags_ForTooltip);
 bool foreground();
 bool takeToggle(int virtualKey, bool& previous);
+bool takeToggleChord(int virtualKey, bool ctrl, bool shift, bool alt, bool& previous);
 void discardClick(const TsmHost* host);
 void addWheel(int delta);
 bool addCharacter(WPARAM character);

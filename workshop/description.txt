@@ -1,6 +1,6 @@
 Republic UI replaces the interface of Workers & Resources: Soviet Republic with a Dear ImGui Direct3D 11 renderer.
 
-It covers the main menu, save and terrain browsers, new republic setup, settings, top HUD bar, left rail, construction shelf, quick tools, building and vehicle inspectors, logistics and construction office tools, economy and population sheets, notifications, research dialogs, and editor panels. Press F9 at any time to switch back to the stock interface.
+It covers the main menu, save and terrain browsers, new republic setup, settings, top HUD bar, left rail, construction shelf, quick tools, building and vehicle inspectors, logistics and construction office tools, economy and population sheets, notifications, research dialogs, and editor panels. Press Ctrl+Shift+U at any time to switch back to the stock interface.
 
 Republic UI also exposes a C-ABI modding service ("wrsr.republic.ui", version 1) so other TesmioLoader plugins can add building buttons, inspector tabs, overlays, sidebar apps, and main menu pages without hooking Direct3D 11. Panel Foundry, Housing Exchange, The Republic Ledger, Republic Search, Stockroom, Efficient Logistics, Roadworks Traffic, and MoveNode work with it out of the box.
 
@@ -12,7 +12,7 @@ Requires the 64-bit Steam game 1.2.0.9 and TesmioLoader 0.4.6. Subscribe to Tesm
 [h2]Описание на русском[/h2]
 Republic UI заменяет интерфейс Workers & Resources: Soviet Republic на рендерер Dear ImGui поверх Direct3D 11.
 
-Плагин охватывает главное меню, списки сохранений и карт, настройку новой республики, параметры, верхнюю и боковую панели, строительное меню, быстрые инструменты, окна зданий и транспорта, логистику и строительные конторы, экономику, население, уведомления, исследования и панели редакторов. Клавиша F9 в любой момент возвращает стандартный интерфейс игры.
+Плагин охватывает главное меню, списки сохранений и карт, настройку новой республики, параметры, верхнюю и боковую панели, строительное меню, быстрые инструменты, окна зданий и транспорта, логистику и строительные конторы, экономику, население, уведомления, исследования и панели редакторов. Сочетание Ctrl+Shift+U в любой момент возвращает стандартный интерфейс игры.
 
 Republic UI предоставляет C-ABI сервис ("wrsr.republic.ui", версия 1), через который другие плагины TesmioLoader могут добавлять кнопки зданий, вкладки инспектора, окна поверх мира, пункты бокового меню и страницы главного меню без перехвата Direct3D 11. Совместим с Panel Foundry, Housing Exchange, The Republic Ledger, Republic Search, Stockroom, Efficient Logistics, Roadworks Traffic и MoveNode.
 

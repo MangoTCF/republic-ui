@@ -11,7 +11,7 @@ Republic UI replaces the in-game interface of Workers & Resources: Soviet Republ
 - Building and vehicle inspectors, logistics and distribution controls, construction office assignment tool, water and sewage instruments, heating gauges, waste views, and research dialogs
 - Economy, population, trade, line, and vehicle lists, plus terrain and building editor panels
 
-Press F9 at any time to switch between Republic UI and the stock interface.
+Press Ctrl+Shift+U at any time to switch between Republic UI and the stock interface.
 
 ## Mod compatibility
 

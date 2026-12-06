@@ -17,8 +17,20 @@ font = subprocess.check_output(
 draw.rectangle((54, 54, 1224, 1224), outline=accent, width=4)
 draw.rectangle((54, 54, 1224, 78), fill=accent)
 draw.text((128, 154), "WORKERS & RESOURCES MODS", font=ImageFont.truetype(font, 44), fill=accent)
-draw.multiline_text((123, 290), "Republic\nUI", spacing=0,
+draw.multiline_text((123, 278), "Republic\nUI", spacing=0,
                     font=ImageFont.truetype(font, 136), fill=paper)
+
+# Compatibility and modding badges alongside "UI".
+badge_font = ImageFont.truetype(font, 32)
+sub_font = ImageFont.truetype(font, 21)
+for bx, col, title, sub in (
+    (360, "#cfa366", "PANEL FOUNDRY", "COMPATIBLE"),
+    (770, "#8fbab1", "MODDING API", "C-ABI SERVICE"),
+):
+    draw.rounded_rectangle((bx, 456, bx + 382, 550), radius=14, fill="#1d2323", outline=col, width=5)
+    draw.rounded_rectangle((bx + 15, 474, bx + 27, 532), radius=4, fill=col)
+    draw.text((bx + 44, 472), title, font=badge_font, fill=paper)
+    draw.text((bx + 44, 512), sub, font=sub_font, fill=col)
 
 # Schematic of the replacement UI: top bar, left rail, inspector window, and gauge dial.
 draw.rectangle((130, 680, 1140, 722), outline=accent, width=6)
